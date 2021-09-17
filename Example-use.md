@@ -6,3 +6,6 @@ On first run, change in algorithm.py:
 
 `#INIT_DFDB = tsv2refDB('hot_db.tsv')`
 
+## To start a Docker run using Jupyter Notebook:
+
+`docker run -v /Users/shuzhao/play/asari_test:/home/jovyan -p 8888:8888 jupyter/scipy-notebook`
