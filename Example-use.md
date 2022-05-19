@@ -1,6 +1,4 @@
-## To process all chromatogram files (extracted using OpenMS for now) in a directory
-
-`python3 -m asari.main /Users/shuzhao/li.projects/asari/T03`
+In progress
 
 
 ## To start a Docker run using Jupyter Notebook:
