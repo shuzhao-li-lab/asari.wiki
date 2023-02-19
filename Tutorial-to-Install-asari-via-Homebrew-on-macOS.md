@@ -1,3 +1,7 @@
+**Note: Python3 is shipped in newer macOS. Simpler install without Homebrew see the page -**
+
+`Install Python and asari on MacOS without administrative privilege`.
+
 ## Install python3 interpreter followed by asari on macOS
 This  tutorial is to help novices navigate with the necessary python interpreter and asari installation on macOS as it could be challenging sometimes if you have multiple python versions installed. [Here](https://frost-lee.github.io/macos-python/) is a good read  to get a gist of how, where and why you could have different versions of python interpreter installed on your Mac in first place.
 
