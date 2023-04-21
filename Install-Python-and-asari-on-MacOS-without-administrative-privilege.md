@@ -25,7 +25,7 @@ $ pip3 install --upgrade numpy
 $ pip3 install --upgrade asari-metabolomics
 ```
 
-## Add asari to command line path. Replace the location with yours, which is something like "/Users/shuzhao/Library/Python/3.8/bin".
+## Add asari to command line path. Replace the location with yours, which is something like "/Users/shuzhao/Library/Python/3.8/bin". Replace `.bash_profile` with `.zshrc` for zsh shell profile.
 ```
 $ echo $PATH
 /usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
