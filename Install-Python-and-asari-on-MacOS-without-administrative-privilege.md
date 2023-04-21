@@ -4,7 +4,8 @@ This was done on my institutional Mac Monterey M1 computer.
 
 If Python3 is not install, this triggers XCode download and install. If not trigger, install XCode on your own.
 
-## After Python3 is installed, update pip3. All packages below will be in user directory not systems directory.
+## After Python3 is installed, update pip3. 
+All packages below will be in user directory not systems directory.
 ```
 $ pip3 install --upgrade pip
 Defaulting to user installation because normal site-packages is not writeable
@@ -25,7 +26,8 @@ $ pip3 install --upgrade numpy
 $ pip3 install --upgrade asari-metabolomics
 ```
 
-## Add asari to command line path. Replace the location with yours, which is something like "/Users/shuzhao/Library/Python/3.8/bin". Replace `.bash_profile` with `.zshrc` for zsh shell profile.
+## Add asari to command line path. 
+Replace the location with yours, which is something like "/Users/shuzhao/Library/Python/3.8/bin". Replace `.bash_profile` with `.zshrc` for zsh shell profile.
 ```
 $ echo $PATH
 /usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
