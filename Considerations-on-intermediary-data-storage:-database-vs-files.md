@@ -8,27 +8,15 @@ Technically, it's feasible to keep the pickle files and asari has an argument to
 The only reason to keep them is inspection of mass tracks, for which example notebooks are provided.
 This is not a strong reason as the composite map should be adequate.
 
+Mass tracks can be the intermediary files to save space for large projects.
+
+Is the XIC function in newer [ThermoRawFileParser](https://github.com/compomics/ThermoRawFileParser) useful to us?
+
 ## How about the composite map?
 The asari dashboard reads the pickle files now. In future development of data navigation tools, the information should be ported to a database.
 
 ## Annotation databases?
 The default data processing uses HMDB and PubChemLite, after khipu construction of empirical compounds.
-In general, annotation should be decoupled rom core asari functions.
-
-## Which database? Mongo, SQL, SQLite?
-SQLite3 has no problem in the size of data, but it's not good at parallel processing, thus not considered in intermediary processes.
-This question for future decisions on server versions and navigation tools.
-```
-# notes
-    # start SQLite database
-    # self.cursor = connect_sqlite_db(self.parameters['project_name'])
-    # if self.number_of_samples > NNN:
-    #      finish in memory first
-    # else:
-    #      start DB after init
-
-    #self.database_name =  os.path.join(self.parameters['outdir'], parameters['project_name'] + '_db.sqlite')
-    #self.cursor = connect_sqlite_db(self.database_name)
-```
+In general, annotation should be decoupled from core asari functions.
 
 
