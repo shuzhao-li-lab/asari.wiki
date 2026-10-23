@@ -1,8 +1,0 @@
-In progress
-
-
-## To start a Docker run using Jupyter Notebook:
-
-`docker run -v /Users/shuzhao/play/asari_test:/home/jovyan -p 8888:8888 jupyter/scipy-notebook`
-
-Notebook examples are to follow.
