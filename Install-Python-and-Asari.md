@@ -3,7 +3,7 @@
 
 ***
 
-## On MacOS (no need of administrative privilege)
+# On MacOS (no need of administrative privilege)
 
 
 
@@ -62,6 +62,6 @@ $ asari --version
 
 ***
 
-## On Linux
+# On Linux
 
 
