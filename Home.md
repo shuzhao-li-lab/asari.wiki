@@ -1,10 +1,10 @@
 A quick guide of using Asari for different workflows. 
 
-- What is metabolomics?
+- What are the types of metabolomics data?
 
 - Installation
 
-- LC-MS workflow
+- [LC-MS workflow](LC‐MS-workflow)
 
 - GC-MS workflow
 
