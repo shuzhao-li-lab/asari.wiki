@@ -1,3 +1,12 @@
+# On MS Windows
+
+
+***
+
+## On MacOS (no need of administrative privilege)
+
+
+
 This was done on my institutional Mac Monterey M1 computer.
 
 ## Open Terminal and Type python3 
@@ -50,3 +59,9 @@ $ asari --version
 
 1.9.2
 ```
+
+***
+
+## On Linux
+
+
