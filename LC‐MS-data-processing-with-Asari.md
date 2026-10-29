@@ -1,5 +1,3 @@
-# LC-MS data processing with Asari
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23535889.svg)](https://doi.org/10.5281/zenodo.23535889)
 
 A reproducible, end-to-end workflow for untargeted LC-MS metabolomics with [Asari](https://github.com/shuzhao-li-lab/asari): from centroid `.mzML` files to a quality-checked feature table, statistics and annotation. It runs on the **BM21** benchmark dataset ([Zenodo 10.5281/zenodo.23535889](https://doi.org/10.5281/zenodo.23535889)).
