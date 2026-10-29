@@ -113,7 +113,7 @@ print(f"{len(lcms)} files for Asari, {len(dda)} DDA files; not in metadata (excl
 example = next(p for p in lcms if by_stem.loc[p.stem, "group"] == "qstd")   # a plasma QC run for step 7
 ```
 
-## 3. Run Asari
+## 3. Run asari
 
 Check a single file first. `asari analyze` reports scan counts, MS levels, the retention time range, estimated mass accuracy and landmark peak heights, which tell you whether the `--ppm` and `--min_peak_height` defaults are sensible for your data:
 
