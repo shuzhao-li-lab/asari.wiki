@@ -1,6 +1,6 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23535889.svg)](https://doi.org/10.5281/zenodo.23535889)
 
-A reproducible, end-to-end workflow for untargeted LC-MS metabolomics with [Asari](https://github.com/shuzhao-li-lab/asari): from centroid `.mzML` files to a quality-checked feature table, statistics and annotation. It runs on the **BM21** benchmark dataset ([Zenodo 10.5281/zenodo.23535889](https://doi.org/10.5281/zenodo.23535889)).
+A reproducible, end-to-end workflow for untargeted LC-MS metabolomics with [asari](https://github.com/shuzhao-li-lab/asari): from centroid `.mzML` files to a quality-checked feature table, statistics and annotation. It runs on the **BM21** benchmark dataset ([Zenodo 10.5281/zenodo.23535889](https://doi.org/10.5281/zenodo.23535889)).
 
 | Step | Description | Output |
 |---|---|---|
@@ -95,7 +95,7 @@ display(meta_raw.head()); display(seq.head())        # use print() outside Jupyt
 
 The metadata file is the sample list. Its `original_file_name` column is the mzML file name (without extension), `sample` is a renamed sample ID, `sample_type` and `group` describe each run (blank, QC, pooled, DDA, dilution series), and `dilution_factor` is filled for the dilution series. `V8-Seq_001.csv` is the instrument injection sequence (its real header is on the second line).
 
-Asari's default LC workflow ignores MS/MS, and DDA files should not be aligned with the study samples, so select the input files from the metadata. Blanks **stay** in the Asari run so they are aligned with the samples and can be used for blank filtering in [step 4](#4-quality-control).
+Asari's default LC workflow ignores MS/MS, and DDA files should not be aligned with the study samples, so select the input files from the metadata. Blanks **stay** in the asari run so they are aligned with the samples and can be used for blank filtering in [step 4](#4-quality-control).
 
 ```python
 meta_raw["stem"] = meta_raw["original_file_name"].astype(str).str.replace(r"\.mzML$", "", regex=True)
@@ -107,7 +107,7 @@ dda  = [p for p in mzml if p.stem in dda_stems]
 lcms = [p for p in mzml if p.stem in by_stem.index and p.stem not in dda_stems]
 unlisted = [p.name for p in mzml if p.stem not in by_stem.index]
 assert dda and lcms, "Check the group column for the DDA runs"
-print(f"{len(lcms)} files for Asari, {len(dda)} DDA files; not in metadata (excluded): {unlisted}")
+print(f"{len(lcms)} files for asari, {len(dda)} DDA files; not in metadata (excluded): {unlisted}")
 
 (ROOT / "asari_input_files.txt").write_text("\n".join(str(p.resolve()) for p in lcms) + "\n")
 example = next(p for p in lcms if by_stem.loc[p.stem, "group"] == "qstd")   # a plasma QC run for step 7
@@ -212,7 +212,7 @@ assert blanks and study, "Check sample_type / group values"
 # QC, pooled and blank_std (blank + standards) runs stay in the table but are not used below.
 
 # Keep features whose median in study samples exceeds 3x the mean blank signal.
-# (3x is a common convention, not an Asari default; tune it for your question.)
+# (3x is a common convention, not an asari default; tune it for your question.)
 blank_ok = X[study].median(axis=1) > 3 * X[blanks].mean(axis=1)
 # Keep features detected in at least half of the study samples.
 detected = (X[study] > 0).mean(axis=1) >= 0.5
