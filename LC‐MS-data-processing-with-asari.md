@@ -1,5 +1,3 @@
-# asari in 5 minutes: from mzML files to a feature table
-
 This page takes you from raw LC-MS files to a feature table in four steps, using a public benchmark dataset.
 
 **Data:** BM21, serial mixtures of human plasma and vegetable juice, HILIC positive mode ([Zenodo, doi:10.5281/zenodo.23535889](https://doi.org/10.5281/zenodo.23535889)). The dataset has 47 centroid `.mzML` files: blanks, plasma QCs, one DDA MS/MS run and the dilution series.
