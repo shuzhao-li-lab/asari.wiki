@@ -10,7 +10,7 @@ A quick guide of using Asari for different workflows.
 
 - MS/MS workflow
 
-- LC-MS/MS workflow
+- [LC-MS/MS workflow] (LC-MS/MS workflow)
 
 - DIMS workflow
 
